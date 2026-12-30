@@ -1,7 +1,7 @@
 // Design tokens, same as the course sample project
 export const colors = {
   bg: '#f5f5f7',
-  card: '#ffffff',
+  card: '#f5edf3ff',
   ink: '#1d1d1f',
   mute: '#6e6e73',
   brand: '#0a84ff',
